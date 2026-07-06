@@ -1,0 +1,6 @@
+Airline,Date,Month,Year,Baggage,Scheduled,Cancelled,Enplaned
+American Eagle,03/2026,3,2026,12000,40000,50,1400000
+American Eagle,04/2026,3,2026,50,10,2,12
+American Eagle,01/2026,4,2026,69,22,13,27
+American Eagle,04/2026,6,2026,50,80,14,78
+American Eagle,07/2026,7,2026,42,40,10,32
